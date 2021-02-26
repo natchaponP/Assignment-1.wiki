@@ -26,24 +26,24 @@
 3.2 เลือกที่อยู่ไฟล์ จากนั้นกด Next
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-2.png)
 3.3 เลือก Run service as LocalSystem (not recommended) จากนั้นกด Next
-<br><img src="image_jenkins/install-3.png" width="500"/><br><br>
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-3.png)
 3.4 กด Test Port ให้มีเครื่องหมายถูก หากไม่มีเครื่องหมายถูกให้เปลี่ยนเลข Port
-<br><img src="image_jenkins/install-4.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-4.png
 3.5 เลือกที่อยู่ java 11 ที่ติดตั้งไว้ จากนั้นกด Next
-<br><img src="image_jenkins/install-5.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-5.png
 3.6 กด Next
-<br><img src="image_jenkins/install-6.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-6.png
 3.7 กด install
-<br><img src="image_jenkins/install-7.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-7.png
 3.8 กด Finish จากนั้น จะเปิดบราวเซอร์ขึ้นมาอัตโนมัติ
-<br><img src="image_jenkins/install-8.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-8.png
 3.9 ไปที่ Path ที่บอกไว้ จากนั้นเปิดไฟล์ initialAdminPassword ขึ้นมาแล้วคัดลอกรหัสมาวางที่ Administrator password จากนั้นกด continue
-<br><img src="image_jenkins/install-9.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-9.png
 3.10 เลือก install suggested plugins จากนั้นรอให้ดาวน์โหลดเสร็จ
-<br><img src="image_jenkins/install-10.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-10.png
 3.11 จากนั้นให้กรอก Username, Password, Full name และ Email address จากนั้นกด Save and Contibue
-<br><img src="image_jenkins/install-11.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-11.png
 3.12 กด Save and Finish
-<br><img src="image_jenkins/install-12.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-12.png
 3.13 กด Start using Jenkins เสร็จเป็นที่เรียบร้อย
-<br><img src="image_jenkins/install-13.png" width="500"/><br><br>
+https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-13.png
