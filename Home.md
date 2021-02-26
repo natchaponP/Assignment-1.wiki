@@ -47,3 +47,13 @@
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-12.png)
 3.13 กด Start using Jenkins เสร็จเป็นที่เรียบร้อย
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-13.png)
+
+# ขั้นตอน การ pull code จาก  github
+1. สร้าง project ใหม่ โดยกด new item
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/config-1.png)
+2.ตั้งชื่อ project แล้วกด freestye project
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/config-2.png)
+3.ไปที่ Source Code Management เลือก Git แล้วกรอก url Github และ เปลี่ยน branch เป็น main
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/config-3.png)
+4.ไปที่ Build Triggles เลือก Poll SCM แล้วใส่เป็น H * * * * เป็นการ pull code ทุก ๆ 1 ชั่วโมงหลังจาก github มีการ push code ใหม่ แล้วทำการกด save
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/config-4.png)
