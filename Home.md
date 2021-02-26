@@ -61,7 +61,19 @@
 # ขั้นตอนการ รัน python บน jenkins
 1. new item และเลือก Pipeline
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/py-1.png)
-2. เลือก Pipeline แล้วทำการเขียน code
+2. เลือก Pipeline แล้วทำการเขียน code กด save แล้วกด build now
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/py-2.png)
-3. 
+3. ดูผลลัพธ์ที่ console output
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/py-3.png)
+
+# ขั้นตอนการทำ Automate Test (Robotframework)
+1.
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-1.png)
+2.
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-2.png)
+3.
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-3.png)
+4.
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-4.png)
+5.
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-5.png)
