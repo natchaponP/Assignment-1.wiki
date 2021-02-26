@@ -28,22 +28,22 @@
 3.3 เลือก Run service as LocalSystem (not recommended) จากนั้นกด Next
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-3.png)
 3.4 กด Test Port ให้มีเครื่องหมายถูก หากไม่มีเครื่องหมายถูกให้เปลี่ยนเลข Port
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-4.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-4.png)
 3.5 เลือกที่อยู่ java 11 ที่ติดตั้งไว้ จากนั้นกด Next
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-5.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-5.png)
 3.6 กด Next
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-6.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-6.png)
 3.7 กด install
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-7.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-7.png)
 3.8 กด Finish จากนั้น จะเปิดบราวเซอร์ขึ้นมาอัตโนมัติ
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-8.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-8.png)
 3.9 ไปที่ Path ที่บอกไว้ จากนั้นเปิดไฟล์ initialAdminPassword ขึ้นมาแล้วคัดลอกรหัสมาวางที่ Administrator password จากนั้นกด continue
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-9.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-9.png)
 3.10 เลือก install suggested plugins จากนั้นรอให้ดาวน์โหลดเสร็จ
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-10.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-10.png)
 3.11 จากนั้นให้กรอก Username, Password, Full name และ Email address จากนั้นกด Save and Contibue
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-11.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-11.png)
 3.12 กด Save and Finish
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-12.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-12.png)
 3.13 กด Start using Jenkins เสร็จเป็นที่เรียบร้อย
-https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-13.png
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-13.png)
