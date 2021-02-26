@@ -8,6 +8,7 @@
 
 จากนั้น สร้าง JENKINS_HOME ที่ variable system
 2.1 ไปที่ ค้นหา > พิมพ์ edit the system environment variables
+![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/install-java-1.png)
 <br><img src="Assignment-1/image_jenkins/install-java-1.png" width="300"/><br><br>
 
 2.2 เลือก environment variables
