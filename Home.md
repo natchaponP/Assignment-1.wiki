@@ -67,13 +67,13 @@
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/py-3.png)
 
 # ขั้นตอนการทำ Automate Test (Robotframework)
-1.
+1. ไปที่ Manage Jenkins แล้วเลือก Manage plugins
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-1.png)
-2.
+2. กด Avaliable แล้วพิมพ์ที่ช่องค้นหาว่า robot framework จากนั้นกด download now and install after restart
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-2.png)
-3.
+3. สร้าง project พิมพ์ชื่อ project และเลือก freestyle project จากนั้นกด ok
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-3.png)
-4.
+4. ไปที่ source code management พิมพ์ url github และ เปลี่ยน branch
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-4.png)
-5.
+5. ไปที่ build เลือก execute windows batch command จากนั้นพิมพ์ robot test.robot จากนั้นกด save
 ![](https://github.com/natchaponP/Assignment-1/blob/main/image_jenkins/auto-5.png)
